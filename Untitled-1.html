@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuBuild | Next-Gen Tech & Event Management</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#2563eb',
+                            purple: '#7c3aed',
+                            dark: '#0f172a',
+                            light: '#f8fafc',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-purple selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 text-2xl font-black tracking-wider text-white">
+                <span class="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">Neu</span>Build
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-blue-400 transition">About Us</a>
+                <a href="#services" class="hover:text-blue-400 transition">Services</a>
+                <a href="#estimator" class="hover:text-blue-400 transition">Estimate Project</a>
+                <a href="#contact" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-semibold transition shadow-lg shadow-purple-500/25">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-36 pb-20 px-6 max-w-7xl mx-auto text-center relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-purple-600/20 rounded-full blur-[120px] -z-10"></div>
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-slate-800 bg-slate-900/60 text-xs text-purple-400 mb-8">
+            <span class="w-2 h-2 rounded-full bg-purple-500 animate-pulse"></span>
+            Integrated Digital & Event Operations
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight mb-6">
+            We Build Digital Products & <br class="hidden md:block"/>
+            <span class="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Execute Scalable Events</span>
+        </h1>
+
+        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+            NeuBuild combines cutting-edge web & mobile app engineering with high-impact, end-to-end event planning, media, and marketing execution.
+        </p>
+
+        <!-- Service Mode Switcher -->
+        <div class="inline-flex p-1.5 rounded-2xl bg-slate-900 border border-slate-800 mb-12">
+            <button id="btn-tech-hero" onclick="switchTab('tech')" class="px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 bg-blue-600 text-white shadow-lg">
+                <i class="fa-solid fa-code mr-2"></i> Tech & App Dev
+            </button>
+            <button id="btn-event-hero" onclick="switchTab('events')" class="px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-400 hover:text-white">
+                <i class="fa-solid fa-bullhorn mr-2"></i> Event Management
+            </button>
+        </div>
+    </section>
+
+    <!-- Dynamic Services Section -->
+    <section id="services" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4">Our Core Expertise</h2>
+            <p class="text-slate-400">Select a division below to explore how we elevate your vision.</p>
+        </div>
+
+        <!-- Tech Division View -->
+        <div id="view-tech" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-blue-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Custom Web Development</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">High-performance, scalable web platforms, SaaS interfaces, and custom enterprise web portals built with modern frameworks.</p>
+                <ul class="text-xs text-slate-500 space-y-2">
+                    <li><i class="fa-solid fa-check text-blue-400 mr-2"></i> React / Next.js / Vue</li>
+                    <li><i class="fa-solid fa-check text-blue-400 mr-2"></i> Scalable Backend APIs</li>
+                </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-blue-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Mobile App Development</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">Native and cross-platform mobile apps for iOS and Android tailored for seamless user interaction and high adoption.</p>
+                <ul class="text-xs text-slate-500 space-y-2">
+                    <li><i class="fa-solid fa-check text-purple-400 mr-2"></i> iOS & Android Applications</li>
+                    <li><i class="fa-solid fa-check text-purple-400 mr-2"></i> Real-time Push & Analytics</li>
+                </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-blue-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">UI/UX & Product Design</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">User-centric design systems, wireframing, interactive prototypes, and conversion rate optimization for digital platforms.</p>
+                <ul class="text-xs text-slate-500 space-y-2">
+                    <li><i class="fa-solid fa-check text-pink-400 mr-2"></i> Figma Prototypes & Audits</li>
+                    <li><i class="fa-solid fa-check text-pink-400 mr-2"></i> Design System Engineering</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Event Division View (Hidden by default) -->
+        <div id="view-events" class="hidden grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-purple-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Planning & Operations</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">Full lifecycle event planning, venue coordination, timeline logistics, and on-site event execution for corporate & public gatherings.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-purple-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-photo-film"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Media, Printing & Branding</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">High-resolution physical signage, stage prints, merch, live event videography, photography, and live-streaming coverage.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-purple-500/50 transition duration-300">
+                <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Marketing, Sales & Ads</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">Targeted digital marketing, social media ad campaigns, ticket sales distribution, sponsor alignment, and promotional outreach.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Project Estimator Section -->
+    <section id="estimator" class="py-20 px-6 bg-slate-900/30 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Dynamic Project Estimator</h2>
+            <p class="text-slate-400 mb-10">Configure your needs to get an instant scope estimate.</p>
+
+            <div class="bg-slate-900 p-8 rounded-3xl border border-slate-800 text-left">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Service Category</label>
+                        <select id="est-category" onchange="calculateEstimate()" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-blue-500">
+                            <option value="tech">Web & App Development</option>
+                            <option value="events">Event Management & Marketing</option>
+                            <option value="both">Integrated Package (Tech + Event)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Project Scale / Reach</label>
+                        <select id="est-scale" onchange="calculateEstimate()" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-blue-500">
+                            <option value="startup">Startup / Single Regional Event</option>
+                            <option value="growth">Growth Company / Multi-Day Summit</option>
+                            <option value="enterprise">Enterprise Platform / Mega Event</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div>
+                        <div class="text-xs text-slate-500 font-medium">Estimated Project Scope</div>
+                        <div id="est-price-display" class="text-3xl font-extrabold text-blue-400">$1,500 – $3,500</div>
+                    </div>
+                    <a href="#contact" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold transition text-sm">
+                        Request Formal Proposal
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Form -->
+    <section id="contact" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-white mb-4">Let's Build Together</h2>
+            <p class="text-slate-400">Tell us about your project or event requirements.</p>
+        </div>
+
+        <form class="space-y-6 bg-slate-900/50 p-8 rounded-3xl border border-slate-800">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-2">Your Name</label>
+                    <input type="text" placeholder="John Doe" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-purple-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-2">Email Address</label>
+                    <input type="email" placeholder="john@example.com" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-purple-500">
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-xs font-medium text-slate-400 mb-2">Primary Interest</label>
+                <select class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-purple-500">
+                    <option>Website / Mobile App Engineering</option>
+                    <option>Complete Event Management & Marketing</option>
+                    <option>Combined Tech & Event Solution</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-xs font-medium text-slate-400 mb-2">Project Brief / Details</label>
+                <textarea rows="4" placeholder="Briefly describe what you'd like NeuBuild to build or manage..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-purple-500"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold transition shadow-lg shadow-purple-500/20">
+                Submit Inquiry
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-10 px-6 text-center text-xs text-slate-500">
+        <p>&copy; 2026 NeuBuild Inc. All rights reserved. Engineering Digital Products & Event Experiences.</p>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        function switchTab(division) {
+            const techBtn = document.getElementById('btn-tech-hero');
+            const eventBtn = document.getElementById('btn-event-hero');
+            const viewTech = document.getElementById('view-tech');
+            const viewEvents = document.getElementById('view-events');
+
+            if (division === 'tech') {
+                viewTech.classList.remove('hidden');
+                viewEvents.classList.add('hidden');
+                techBtn.className = 'px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 bg-blue-600 text-white shadow-lg';
+                eventBtn.className = 'px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-400 hover:text-white';
+            } else {
+                viewTech.classList.add('hidden');
+                viewEvents.classList.remove('hidden');
+                eventBtn.className = 'px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 bg-purple-600 text-white shadow-lg';
+                techBtn.className = 'px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-400 hover:text-white';
+            }
+        }
+
+        function calculateEstimate() {
+            const cat = document.getElementById('est-category').value;
+            const scale = document.getElementById('est-scale').value;
+            const display = document.getElementById('est-price-display');
+
+            const priceMap = {
+                'tech': { 'startup': '$1,500 – $3,500', 'growth': '$4,000 – $8,500', 'enterprise': '$10,000+' },
+                'events': { 'startup': '$1,000 – $2,500', 'growth': '$3,500 – $7,000', 'enterprise': '$8,500+' },
+                'both': { 'startup': '$2,500 – $5,000', 'growth': '$7,000 – $14,000', 'enterprise': '$18,000+' }
+            };
+
+            display.innerText = priceMap[cat][scale];
+        }
+    </script>
+</body>
+</html>
